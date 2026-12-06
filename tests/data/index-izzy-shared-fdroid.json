@@ -1,0 +1,135 @@
+{
+ "packages": {
+  "com.github.mikulash.shareasqr": {
+   "metadata": {
+    "added": 1745343893000,
+    "authorName": "Mikulas Heinz",
+    "categories": [
+     "Connectivity",
+     "Internet",
+     "System"
+    ],
+    "description": {
+     "en-US": "ShareAsQR is a lightweight Android app designed to make generating QR codes\nas simple and efficient as possible. Unlike other apps, ShareAsQR focuses\nsolely on QR code generation, keeping the app small and fast.\n\nFeatures:\n\n* QR Code Generation\n* Sharing generated QR images\n"
+    },
+    "icon": {
+     "en-US": {
+      "name": "/com.github.mikulash.shareasqr/en-US/icon_keFk2xi4RELV64gpsM3vnPKmFXlw_lJn5x02yZDTa-M=.png",
+      "sha256": "91e164db18b84442d5eb8829b0cdef9cf2a6157970fe5267e71d36c990d36be3",
+      "size": 22451
+     }
+    },
+    "issueTracker": "https://github.com/mikulash/ShareAsQR/issues",
+    "lastUpdated": 1745343893000,
+    "license": "MIT",
+    "name": {
+     "en-US": "ShareAsQR"
+    },
+    "preferredSigner": "61f720d45b9cb7e82c9eec4a549d25fe2bee34a77e78ef19502bc13bac48ab43",
+    "screenshots": {
+     "phone": {
+      "en-US": [
+       {
+        "name": "/com.github.mikulash.shareasqr/en-US/phoneScreenshots/Screenshot_customText.png",
+        "sha256": "ba6d40f3e2d3c107e5db49ae4039d77063cad8dea39ff2c0e1126c9c32876880",
+        "size": 275378
+       },
+       {
+        "name": "/com.github.mikulash.shareasqr/en-US/phoneScreenshots/Screenshot_from_other_apps.png",
+        "sha256": "65db22e2be716268ce94225942583211a048f4f8d2625e445b3d330dfad65b7c",
+        "size": 556835
+       },
+       {
+        "name": "/com.github.mikulash.shareasqr/en-US/phoneScreenshots/Screenshot_share_qr_image.png",
+        "sha256": "39a650711baa6d1de79c286101599a1a34b9239951ef1544aca538b59895e0bf",
+        "size": 320736
+       }
+      ]
+     }
+    },
+    "sourceCode": "https://github.com/mikulash/ShareAsQR",
+    "summary": {
+     "en-US": "A lightweight app for QR code generation from text or sharing from other apps."
+    }
+   },
+   "versions": {
+    "8a327aa7d88ed34a4fd5de5cbf5f6701df5c9e1f8c26ea3ee1b41f64529dc5c3": {
+     "added": 1745343893000,
+     "file": {
+      "ipfsCIDv1": "bafybeienkxgdahz6bjdfv564e7uff7ch5dl63gmuwveogxgvwpgiu7qs64",
+      "name": "/com.github.mikulash.shareasqr_3.apk",
+      "sha256": "8a327aa7d88ed34a4fd5de5cbf5f6701df5c9e1f8c26ea3ee1b41f64529dc5c3",
+      "size": 1127635
+     },
+     "manifest": {
+      "nativecode": [
+       "arm64-v8a",
+       "armeabi-v7a",
+       "x86",
+       "x86_64"
+      ],
+      "signer": {
+       "sha256": [
+        "61f720d45b9cb7e82c9eec4a549d25fe2bee34a77e78ef19502bc13bac48ab43"
+       ]
+      },
+      "usesPermission": [
+       {
+        "name": "com.github.mikulash.shareasqr.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+       },
+       {
+        "name": "android.permission.CAMERA"
+       }
+      ],
+      "usesSdk": {
+       "minSdkVersion": 24,
+       "targetSdkVersion": 35
+      },
+      "versionCode": 3,
+      "versionName": "1.0.3"
+     },
+     "src": {
+      "name": "/com.github.mikulash.shareasqr_3_src.tar.gz",
+      "sha256": "f91bb3ea49ff3796415abe77906e559afe64e8d4335d101d7ccfc87848578f11",
+      "size": 2611005
+     }
+    }
+   }
+  }
+ },
+ "repo": {
+  "name": {
+   "ar": "F-Droid",
+   "ba": "F-Droid",
+   "ca": "F-Droid",
+   "cs": "F-Droid",
+   "de": "F-Droid",
+   "en-GB": "F-Droid",
+   "en-US": "F-Droid",
+   "es": "F-Droid",
+   "fa": "اف‌دروید",
+   "fr": "F-Droid",
+   "ga": "F-Droid",
+   "id": "F-Droid",
+   "ja": "F-Droid",
+   "ko": "F-Droid",
+   "lt": "F-Droid",
+   "lv": "F-Droid",
+   "pl": "F-Droid",
+   "pt-BR": "F-Droid",
+   "ru": "F-Droid",
+   "sq": "F-Droid",
+   "sr": "F-Droid",
+   "sv": "F-Droid",
+   "sw": "F-Droid",
+   "ta": "எஃப்-டிராய்டு",
+   "tr": "F-Droid",
+   "ug": "F-Droid",
+   "uk": "F-Droid",
+   "yue": "F-Droid",
+   "zh-CN": "F-Droid",
+   "zh-TW": "F-Droid"
+  },
+  "timestamp": 1796416622837
+ }
+}

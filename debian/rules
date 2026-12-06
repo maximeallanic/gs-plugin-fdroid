@@ -1,0 +1,19 @@
+#!/usr/bin/make -f
+# The plugin directory comes from gnome-software.pc inside meson.build.
+# The helper path is fixed by the plugin (R5): /usr/libexec/gnome-software-fdroid.
+include /usr/share/dpkg/architecture.mk
+
+%:
+	dh $@ --buildsystem=meson
+
+override_dh_auto_configure:
+	dh_auto_configure -- -Dlibexecdir=/usr/libexec
+
+# libgnomesoftware is private to gnome-software (not in ldconfig paths).
+override_dh_shlibdeps:
+	dh_shlibdeps -- -l/usr/lib/$(DEB_HOST_MULTIARCH)/gnome-software
+
+# Record the exact gnome-software-dev version this build was made against.
+GS_BUILT_AGAINST := $(shell dpkg-query -W -f='$${Version}' gnome-software-dev)
+override_dh_gencontrol:
+	dh_gencontrol -- -Vgs:BuiltAgainst=$(GS_BUILT_AGAINST)

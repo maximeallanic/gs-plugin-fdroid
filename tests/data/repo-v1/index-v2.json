@@ -1,0 +1,416 @@
+{
+ "packages": {
+  "com.starapps.tools.tnefextractor": {
+   "metadata": {
+    "added": 1592179200000,
+    "authorName": "StarApps GmbH",
+    "categories": [
+     "Internet"
+    ],
+    "changelog": "https://gitlab.starapps-network.com/tools/tnef-extractor/-/releases",
+    "issueTracker": "https://gitlab.starapps-network.com/tools/tnef-extractor/issues",
+    "lastUpdated": 1592179200000,
+    "license": "GPL-3.0-or-later",
+    "name": {
+     "en-US": "TNEF Extractor"
+    },
+    "preferredSigner": "0b4753eea1c0268134d9e40f8e90d49f4e8d57c990e187c742780c22f2c90924",
+    "sourceCode": "https://gitlab.starapps-network.com/tools/tnef-extractor"
+   },
+   "versions": {
+    "3446318385d1fc293a86f9a9ee52cfb5548331daea6a33b27a264229077b490f": {
+     "added": 1592179200000,
+     "antiFeatures": {
+      "NSFW": {},
+      "NoSourceSince": {
+       "en-US": "1.0.0"
+      }
+     },
+     "file": {
+      "ipfsCIDv1": "bafybeiaed6rjofoo637ma3hvk4uwdbslin7psoblxluulq4mudfbkjhany",
+      "name": "/com.starapps.tools.tnefextractor_1.apk",
+      "sha256": "3446318385d1fc293a86f9a9ee52cfb5548331daea6a33b27a264229077b490f",
+      "size": 1338250
+     },
+     "manifest": {
+      "signer": {
+       "sha256": [
+        "0b4753eea1c0268134d9e40f8e90d49f4e8d57c990e187c742780c22f2c90924"
+       ]
+      },
+      "usesPermission": [
+       {
+        "name": "android.permission.WRITE_EXTERNAL_STORAGE"
+       },
+       {
+        "name": "android.permission.READ_EXTERNAL_STORAGE"
+       }
+      ],
+      "usesSdk": {
+       "minSdkVersion": 15,
+       "targetSdkVersion": 29
+      },
+      "versionCode": 1,
+      "versionName": "1.0.0"
+     },
+     "src": {
+      "name": "/com.starapps.tools.tnefextractor_1_src.tar.gz",
+      "sha256": "cd60558f792b8cb95eafeaf82beba3fed55f09b66500afd7c36503be77455a66",
+      "size": 27957
+     }
+    }
+   }
+  },
+  "eu.quelltext.gita": {
+   "metadata": {
+    "added": 1549065600000,
+    "authorName": "Nicco Kunzmann",
+    "categories": [
+     "Internet",
+     "Reading",
+     "Religion"
+    ],
+    "description": {
+     "de": "Die Bhagavad Gita ist eins der meist gelesenen Bücher in Indien. Viele Inder tragen sie immer bei sich, um darin zu lesen und die Wahrheit zu verinnerlichen. Es ist die Bibel der Hindus. Die Bhagavad Gita gilt als eine der wichtigsten Schriften im Yoga und hilft uns besonders, den Alltag bewusst zu leben und zu spiritualisieren.\nInhalt:\n<ul><li>Kompletter Text in Deutsch</li><li>Kapitel- und Versansicht</li><li>Schlichte Oberfläche</li><li>Maximale Kompatibilität mit allen Android Versionen</li></ul>\n\n",
+     "en": "Bhagavad Gita, also known as the Gita -\"The Song of God\" is a practical guide to one's life that guides one to re-organise their life, achieve inner peace and approach the Supreme (the Ultimate Reality). It is a 700-verse text in Sanskrit which comprises chapters 23 through 40 in the Bhishma-Parva section of the Mahabharata.\nThe Bhagavad Gita is a dialogue between Arjuna, a supernaturally gifted warrior and his guide and charioteer Lord Krishna on the battlefield of Kurukshetra. As both armies stand ready for the battle, the mighty warrior Arjuna, on observing the warriors on both sides becomes overwhelmed with grief and compassion due to the fear of losing his relatives and friends and the consequent sins attributed to killing his own relatives. So, he surrenders to Lord Krishna, seeking a solution. Thus, follows the wisdom of the Bhagavad Gita. Over 18 chapters, the Bhagavad Gita packs an intense analysis of life, emotions and ambitions, discussion of various types of yoga, including Jnana, Bhakti, Karma and Raja, the difference between Self and the material body as well as the revelation of the Ultimate Purpose of Life.\nFeatures:\n<ul><li>Complete text in English</li><li>View chapters and verses</li><li>Plain interface</li><li>Maximum compatibility with all Android versions</li></ul>\n\n"
+    },
+    "icon": {
+     "en-US": {
+      "name": "/icons/eu.quelltext.gita.6.png",
+      "sha256": "101820fba3437e9170602e7e424497b45dc48bbd4bbaa5591bafb86706b9c9dd",
+      "size": 4631
+     }
+    },
+    "issueTracker": "https://github.com/niccokunzmann/bhagavad-gita-android/issues",
+    "lastUpdated": 1549065600000,
+    "license": "GPL-3.0-or-later",
+    "name": {
+     "de": "Bhagavad Gita",
+     "en": "Bhagavad Gita",
+     "en-US": "Bhagavad Gita"
+    },
+    "preferredSigner": "0d39307727f15004267e01c5d5d429243383cb86389ce9a862774a334fed6e81",
+    "sourceCode": "https://github.com/niccokunzmann/bhagavad-gita-android/",
+    "summary": {
+     "de": "Ein spirituelles Buch über die Beziehung von Mensch, Gott und der Ewigkeit",
+     "en": "A spiritual book about the relation between men, God and the Ethernal"
+    }
+   },
+   "versions": {
+    "1dc68f1ff0bff92408dc8b472c2afafec2f45cabb269a0a10cb4222d34b8d8cb": {
+     "added": 1549065600000,
+     "file": {
+      "ipfsCIDv1": "bafybeiejt2jg4b5kzyomtunkawzb5rrkfpaxvnd67t2c4bmigfh37rp4q4",
+      "name": "/eu.quelltext.gita_6.apk",
+      "sha256": "1dc68f1ff0bff92408dc8b472c2afafec2f45cabb269a0a10cb4222d34b8d8cb",
+      "size": 895225
+     },
+     "manifest": {
+      "signer": {
+       "sha256": [
+        "0d39307727f15004267e01c5d5d429243383cb86389ce9a862774a334fed6e81"
+       ]
+      },
+      "usesSdk": {
+       "minSdkVersion": 1,
+       "targetSdkVersion": 28
+      },
+      "versionCode": 6,
+      "versionName": "1.5"
+     },
+     "src": {
+      "name": "/eu.quelltext.gita_6_src.tar.gz",
+      "sha256": "b2879f58ea819482f880c61d06377088ec4e69e4f3299e7da4818517ceeb2851",
+      "size": 953822
+     }
+    }
+   }
+  },
+  "net.satka.bleManager": {
+   "metadata": {
+    "added": 1741200751000,
+    "authorEmail": "petr.satka@gmail.com",
+    "authorName": "Petr Šatka",
+    "categories": [
+     "Connectivity",
+     "Development"
+    ],
+    "description": {
+     "en-US": "The BLE Manager app for Android simplifies managing your device’s characteristics.\nNo additional libraries are required to use the app with your device. Annotate each characteristic with a descriptor specifying the data type, graphical component, and optional properties like minimum and maximum values. That’s all! Once connected, the app automatically displays the described characteristics, enabling you to read and modify their values. All components fully support notifications and indications from your device for seamless interaction.\n"
+    },
+    "donate": [
+     "https://www.paypal.com/donate/?hosted_button_id=CMFG2C4BNH9P2"
+    ],
+    "icon": {
+     "en-US": {
+      "name": "/net.satka.bleManager/en-US/icon_cFAoXeFDmEFM-FGvB160j48fZ5Qdja92eFUm_eDaLPk=.png",
+      "sha256": "7050285de14398414cf851af075eb48f8f1f67941d8daf76785526fde0da2cf9",
+      "size": 16174
+     }
+    },
+    "issueTracker": "https://github.com/petrsatka/BLEManager/issues",
+    "lastUpdated": 1741200751000,
+    "license": "MIT",
+    "name": {
+     "en-US": "BLE Manager"
+    },
+    "preferredSigner": "488cec96adfc0eb5b6af731c5e076e8ab39dac8c7a2b590063d11c71bb6b61f7",
+    "screenshots": {
+     "phone": {
+      "en-US": [
+       {
+        "name": "/net.satka.bleManager/en-US/phoneScreenshots/1.png",
+        "sha256": "015ecceecc78b6f5f34413bd86f9f7acad585a11e96f2597d9e183d4f3650637",
+        "size": 152285
+       },
+       {
+        "name": "/net.satka.bleManager/en-US/phoneScreenshots/2.png",
+        "sha256": "8c042fa15514d3d726e4cecdbd9ddb96e8955d5fba94d02e31366fa535f68c2f",
+        "size": 691997
+       },
+       {
+        "name": "/net.satka.bleManager/en-US/phoneScreenshots/3.png",
+        "sha256": "2e4921c94dd036f6966293caa020b4db5228631d8a3d05d2980b69d5bc90fd2a",
+        "size": 99191
+       },
+       {
+        "name": "/net.satka.bleManager/en-US/phoneScreenshots/4.png",
+        "sha256": "37111378a58666ebe2b65f5a1863327554772034ef3b0ce4fe3e442a5dcfac52",
+        "size": 90396
+       },
+       {
+        "name": "/net.satka.bleManager/en-US/phoneScreenshots/5.png",
+        "sha256": "feede8f885c7f7307c469c41b252bb2e75fba1879870e5aff7bfdb373456b9df",
+        "size": 157669
+       }
+      ]
+     }
+    },
+    "sourceCode": "https://github.com/petrsatka/BLEManager/tree/main/AndroidApp",
+    "summary": {
+     "en-US": "Control your BLE devices easily. No libraries needed."
+    },
+    "webSite": "https://github.com/petrsatka/BLEManager"
+   },
+   "versions": {
+    "5531f942dd583cadf7fad0ee90be616943f23592975e53f79bc6caf0704d98c9": {
+     "added": 1741200751000,
+     "antiFeatures": {
+      "NonFreeNet": {
+       "en-US": "Connects to github.com to look up updates"
+      },
+      "Tracking": {
+       "en-US": "Connects to github.com to look up updates"
+      }
+     },
+     "file": {
+      "ipfsCIDv1": "bafybeicndkasnwj6mehfzyescnv5hkbdxvuw6iddupmdxtmg6opc6fn6h4",
+      "name": "/net.satka.bleManager_19.apk",
+      "sha256": "5531f942dd583cadf7fad0ee90be616943f23592975e53f79bc6caf0704d98c9",
+      "size": 4760445
+     },
+     "manifest": {
+      "nativecode": [
+       "arm64-v8a",
+       "armeabi-v7a",
+       "x86",
+       "x86_64"
+      ],
+      "signer": {
+       "sha256": [
+        "488cec96adfc0eb5b6af731c5e076e8ab39dac8c7a2b590063d11c71bb6b61f7"
+       ]
+      },
+      "usesPermission": [
+       {
+        "name": "android.permission.BLUETOOTH"
+       },
+       {
+        "name": "android.permission.BLUETOOTH_SCAN"
+       },
+       {
+        "name": "android.permission.BLUETOOTH_CONNECT"
+       },
+       {
+        "name": "android.permission.BLUETOOTH_ADMIN"
+       },
+       {
+        "name": "android.permission.INTERNET"
+       },
+       {
+        "name": "net.satka.bleManager.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+       }
+      ],
+      "usesSdk": {
+       "minSdkVersion": 33,
+       "targetSdkVersion": 35
+      },
+      "versionCode": 19,
+      "versionName": "19"
+     },
+     "src": {
+      "name": "/net.satka.bleManager_19_src.tar.gz",
+      "sha256": "2bc457834dd3f29e4843bd00116349c3f04790d898d433d34a673fe5fcfa87e8",
+      "size": 4442859
+     }
+    }
+   }
+  },
+  "nodomain.hoopdraw": {
+   "metadata": {
+    "added": 1753056438000,
+    "authorName": "Mystic Jungle",
+    "authorWebSite": "https://mystic-jungle.itch.io/",
+    "categories": [
+     "Sport Game"
+    ],
+    "description": {
+     "en-US": "Draw your way through levels as you bring a basketball to each hoop.\n"
+    },
+    "issueTracker": "https://codeberg.org/MysticJungle/hoop-draw/issues",
+    "lastUpdated": 1753056438000,
+    "license": "CC0-1.0",
+    "name": {
+     "en-US": "Hoop Draw"
+    },
+    "preferredSigner": "c9d6fa15e8a5fc94078ec0f32c37e0d0f54731f261705b662519e9640786769b",
+    "sourceCode": "https://codeberg.org/MysticJungle/hoop-draw",
+    "summary": {
+     "en-US": "Draw lines to get a basketball into the hoop"
+    },
+    "webSite": "https://mystic-jungle.itch.io/hoop-draw"
+   },
+   "versions": {
+    "5c40451bf807f1878e40add9dacf3dde0e5ce420c171cbaaba9f9e8d3563d074": {
+     "added": 1753056438000,
+     "file": {
+      "ipfsCIDv1": "bafybeierx2nckigwa54opaeelxt437t5h2qrns6owme2p2mranpxovt3n4",
+      "name": "/nodomain.hoopdraw_1.apk",
+      "sha256": "5c40451bf807f1878e40add9dacf3dde0e5ce420c171cbaaba9f9e8d3563d074",
+      "size": 25704375
+     },
+     "manifest": {
+      "features": [
+       {
+        "name": "android.hardware.vulkan.version"
+       }
+      ],
+      "nativecode": [
+       "arm64-v8a"
+      ],
+      "signer": {
+       "sha256": [
+        "c9d6fa15e8a5fc94078ec0f32c37e0d0f54731f261705b662519e9640786769b"
+       ]
+      },
+      "usesSdk": {
+       "minSdkVersion": 21,
+       "targetSdkVersion": 34
+      },
+      "versionCode": 1,
+      "versionName": "1.0.0"
+     },
+     "src": {
+      "name": "/nodomain.hoopdraw_1_src.tar.gz",
+      "sha256": "422c855aa505f0f0084df84542b7d16ea0e0f4faf9d9b487d6f288ab0870d1f7",
+      "size": 28841
+     },
+     "whatsNew": {
+      "en-US": "Initial release\n"
+     }
+    }
+   }
+  },
+  "org.basic.lg": {
+   "metadata": {
+    "added": 1602547200000,
+    "categories": [
+     "Remote Controller"
+    ],
+    "description": {
+     "en-us": "You can control the LG TVs with your device's infrared sensor."
+    },
+    "issueTracker": "https://gitlab.com/basic_app/remote_lg/-/issues",
+    "lastUpdated": 1602547200000,
+    "license": "GPL-3.0-only",
+    "name": {
+     "en-US": "LG"
+    },
+    "preferredSigner": "0d3536933dea98101c4050b8e035635620c4b5c2e80cf8936f37c62fbed35d17",
+    "sourceCode": "https://gitlab.com/basic_app/remote_lg",
+    "summary": {
+     "en-us": "Remote for device with ir."
+    }
+   },
+   "versions": {
+    "a34c2ddc90e71aee07eabd0953cb3470ab23fa3e8bc231848c147fc571642492": {
+     "added": 1602547200000,
+     "file": {
+      "ipfsCIDv1": "bafybeifzcpt2erumki4ioc7llbggrmwowyxfiynhxpppkyuaepryxu2iom",
+      "name": "/org.basic.lg_3.apk",
+      "sha256": "a34c2ddc90e71aee07eabd0953cb3470ab23fa3e8bc231848c147fc571642492",
+      "size": 1542567
+     },
+     "manifest": {
+      "signer": {
+       "sha256": [
+        "0d3536933dea98101c4050b8e035635620c4b5c2e80cf8936f37c62fbed35d17"
+       ]
+      },
+      "usesPermission": [
+       {
+        "name": "android.permission.TRANSMIT_IR"
+       }
+      ],
+      "usesSdk": {
+       "minSdkVersion": 19,
+       "targetSdkVersion": 30
+      },
+      "versionCode": 3,
+      "versionName": "3.0"
+     },
+     "src": {
+      "name": "/org.basic.lg_3_src.tar.gz",
+      "sha256": "5f3d761977e301f2da8ec530c6360b8a14cd98cd5082bd80173d01a6173dea4f",
+      "size": 14955
+     }
+    }
+   }
+  }
+ },
+ "repo": {
+  "name": {
+   "ar": "F-Droid",
+   "ba": "F-Droid",
+   "ca": "F-Droid",
+   "cs": "F-Droid",
+   "de": "F-Droid",
+   "en-GB": "F-Droid",
+   "en-US": "F-Droid",
+   "es": "F-Droid",
+   "fa": "اف‌دروید",
+   "fr": "F-Droid",
+   "ga": "F-Droid",
+   "id": "F-Droid",
+   "ja": "F-Droid",
+   "ko": "F-Droid",
+   "lt": "F-Droid",
+   "lv": "F-Droid",
+   "pl": "F-Droid",
+   "pt-BR": "F-Droid",
+   "ru": "F-Droid",
+   "sq": "F-Droid",
+   "sr": "F-Droid",
+   "sv": "F-Droid",
+   "sw": "F-Droid",
+   "ta": "எஃப்-டிராய்டு",
+   "tr": "F-Droid",
+   "ug": "F-Droid",
+   "uk": "F-Droid",
+   "yue": "F-Droid",
+   "zh-CN": "F-Droid",
+   "zh-TW": "F-Droid"
+  },
+  "timestamp": 1794610109042
+ }
+}

@@ -1,0 +1,32 @@
+Source: gnome-software-fdroid
+Section: gnome
+Priority: optional
+Maintainer: Maxime Allanic <7780671+maximeallanic@users.noreply.github.com>
+Build-Depends: debhelper-compat (= 13),
+ libglib2.0-dev (>= 2.76),
+ libgnutls28-dev (>= 3.6),
+ libjson-glib-dev,
+ libarchive-dev,
+ libsoup-3.0-dev,
+ libxmlb-dev,
+ libappstream-dev,
+ gnome-software-dev (>= 51.0),
+ gnome-software (>= 51.0),
+ meson (>= 1.0),
+ pkgconf,
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+
+Package: gnome-software-fdroid
+Architecture: any
+# No upper bound on gnome-software: an upgrade must never be held back by this plugin.
+# ABI safety comes from the versioned plugin directory (plugins-23) and the soname libgnomesoftware.so.23.
+Depends: ${shlibs:Depends}, ${misc:Depends}, gnome-software (>= 51.0)
+Recommends: apksigner
+XB-GS-API: plugins-23
+XB-Gs-Version: ${gs:BuiltAgainst}
+Description: F-Droid apps in GNOME Software through Android Translation Layer
+ A GNOME Software plugin that lists, installs and updates apps from F-Droid
+ repositories. The repository index is verified against its signed entry,
+ converted by a separate helper and every APK is checked against the signed
+ index before it is handed to Android Translation Layer.

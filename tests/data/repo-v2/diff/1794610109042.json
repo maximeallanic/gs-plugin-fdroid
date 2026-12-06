@@ -1,0 +1,73 @@
+{
+ "packages": {
+  "net.satka.bleManager": {
+   "versions": {
+    "abababababababababababababababababababababababababababababababab": {
+     "added": 1741200751000,
+     "antiFeatures": {
+      "NonFreeNet": {
+       "en-US": "Connects to github.com to look up updates"
+      },
+      "Tracking": {
+       "en-US": "Connects to github.com to look up updates"
+      }
+     },
+     "file": {
+      "ipfsCIDv1": "bafybeicndkasnwj6mehfzyescnv5hkbdxvuw6iddupmdxtmg6opc6fn6h4",
+      "name": "/net.satka.bleManager_19-bumped.apk",
+      "sha256": "abababababababababababababababababababababababababababababababab",
+      "size": 4760445
+     },
+     "manifest": {
+      "nativecode": [
+       "arm64-v8a",
+       "armeabi-v7a",
+       "x86",
+       "x86_64"
+      ],
+      "signer": {
+       "sha256": [
+        "488cec96adfc0eb5b6af731c5e076e8ab39dac8c7a2b590063d11c71bb6b61f7"
+       ]
+      },
+      "usesPermission": [
+       {
+        "name": "android.permission.BLUETOOTH"
+       },
+       {
+        "name": "android.permission.BLUETOOTH_SCAN"
+       },
+       {
+        "name": "android.permission.BLUETOOTH_CONNECT"
+       },
+       {
+        "name": "android.permission.BLUETOOTH_ADMIN"
+       },
+       {
+        "name": "android.permission.INTERNET"
+       },
+       {
+        "name": "net.satka.bleManager.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+       }
+      ],
+      "usesSdk": {
+       "minSdkVersion": 33,
+       "targetSdkVersion": 35
+      },
+      "versionCode": 20,
+      "versionName": "19-bumped"
+     },
+     "src": {
+      "name": "/net.satka.bleManager_19_src.tar.gz",
+      "sha256": "2bc457834dd3f29e4843bd00116349c3f04790d898d433d34a673fe5fcfa87e8",
+      "size": 4442859
+     }
+    }
+   }
+  },
+  "nodomain.hoopdraw": null
+ },
+ "repo": {
+  "timestamp": 1794610109043
+ }
+}

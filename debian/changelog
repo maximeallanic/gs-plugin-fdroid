@@ -1,0 +1,38 @@
+gnome-software-fdroid (0.1.4) unstable; urgency=medium
+
+  * Suggest IzzyOnDroid in the Repositories dialog, not added until the user
+    enables it (its signing key is pinned and checked against its entry.jar).
+  * A package installed from one repository and offered by another is refused
+    with a message naming both repositories, and saying when they sign it with
+    different keys.
+  * A search offers a package once, from the first repository (F-Droid).
+
+ -- Maxime Allanic <7780671+maximeallanic@users.noreply.github.com>  Wed, 25 Nov 2026 14:00:00 +0100
+
+gnome-software-fdroid (0.1.3) unstable; urgency=medium
+
+  * Adopt an app installed outside GNOME Software (the F-Droid client in ATL)
+    when its APK is a catalogue release: its catalogue page shows it
+    installed, removable and updatable instead of a separate local app.
+
+ -- Maxime Allanic <7780671+maximeallanic@users.noreply.github.com>  Wed, 18 Nov 2026 12:00:00 +0100
+
+gnome-software-fdroid (0.1.2) unstable; urgency=medium
+
+  * Map the finer F-Droid categories of the 2025 index (VLC was filed under
+    Utility); an unknown category no longer adds Utility next to known ones.
+
+ -- Maxime Allanic <7780671+maximeallanic@users.noreply.github.com>  Mon, 16 Nov 2026 23:55:00 +0100
+
+gnome-software-fdroid (0.1.1) unstable; urgency=medium
+
+  * Pass the app's freedesktop categories to ATL --install (Categories= in the launcher).
+
+ -- Maxime Allanic <7780671+maximeallanic@users.noreply.github.com>  Sun, 15 Nov 2026 02:00:00 +0100
+
+gnome-software-fdroid (0.1.0) unstable; urgency=medium
+
+  * Initial local package: F-Droid plugin for GNOME Software 51 and the
+    gs-fdroid-convert helper.
+
+ -- Maxime Allanic <7780671+maximeallanic@users.noreply.github.com>  Sun, 15 Nov 2026 00:00:00 +0100

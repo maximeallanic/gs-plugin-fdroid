@@ -1,0 +1,154 @@
+{
+ "packages": {
+  "com.github.mikulash.shareasqr": {
+   "metadata": {
+    "added": 1756080000000,
+    "authorEmail": "heinz.mikulas@gmail.com",
+    "authorName": "Mikulash",
+    "categories": [
+     "Connectivity"
+    ],
+    "changelog": "https://github.com/mikulash/ShareAsQR/releases",
+    "description": {
+     "en-US": "<p>ShareAsQR is a lightweight Android app designed to make generating QR codes as simple and efficient as possible. Unlike other apps, ShareAsQR focuses solely on QR code generation, keeping the app small and fast.</p><p>Features:</p><ul><li>QR Code Generation</li><li>Sharing generated QR images</li></ul>"
+    },
+    "icon": {
+     "en-US": {
+      "name": "/com.github.mikulash.shareasqr/en-US/icon.png",
+      "sha256": "797c77f400d49f1cff4d370c3fcea3bd94ad98333f131c423688e95599aba1a1",
+      "size": 6861
+     }
+    },
+    "issueTracker": "https://github.com/mikulash/ShareAsQR/issues",
+    "lastUpdated": 1756080000000,
+    "license": "MIT",
+    "name": {
+     "en-US": "ShareAsQR"
+    },
+    "preferredSigner": "d15157bff0b0cc436ad41bba05477dc8347d8ec699541ad68fec381a25987b49",
+    "screenshots": {
+     "phone": {
+      "en-US": [
+       {
+        "name": "/com.github.mikulash.shareasqr/en-US/phoneScreenshots/Screenshot_customText.png",
+        "sha256": "5353b3e5f276323a31c30dd443c0a10ce8f2b3623c0dae0a19c045eb63c607ed",
+        "size": 13846
+       },
+       {
+        "name": "/com.github.mikulash.shareasqr/en-US/phoneScreenshots/Screenshot_from_other_apps.png",
+        "sha256": "83883547aeff8bc8d10875a28fbe2a092621c2ebcfb7cab3064fb3be01a8ad5d",
+        "size": 31489
+       },
+       {
+        "name": "/com.github.mikulash.shareasqr/en-US/phoneScreenshots/Screenshot_share_qr_image.png",
+        "sha256": "6a87764559f6e3846d9822006562833df40c78be16d9eb5f2013c30ecddf9838",
+        "size": 19024
+       }
+      ]
+     }
+    },
+    "sourceCode": "https://github.com/mikulash/ShareAsQR",
+    "summary": {
+     "en-US": "A lightweight app for QR code generation from text or sharing from other apps."
+    }
+   },
+   "versions": {
+    "96bc34f8a4ed2271a0161a56e6b766642da81132a0258f6b15d59c60ed524f07": {
+     "added": 1756080000000,
+     "file": {
+      "name": "/com.github.mikulash.shareasqr_4.apk",
+      "sha256": "96bc34f8a4ed2271a0161a56e6b766642da81132a0258f6b15d59c60ed524f07",
+      "size": 1127603
+     },
+     "manifest": {
+      "nativecode": [
+       "arm64-v8a",
+       "armeabi-v7a",
+       "x86",
+       "x86_64"
+      ],
+      "signer": {
+       "sha256": [
+        "d15157bff0b0cc436ad41bba05477dc8347d8ec699541ad68fec381a25987b49"
+       ]
+      },
+      "usesPermission": [
+       {
+        "name": "com.github.mikulash.shareasqr.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+       }
+      ],
+      "usesSdk": {
+       "minSdkVersion": 24,
+       "targetSdkVersion": 35
+      },
+      "versionCode": 4,
+      "versionName": "1.0.4"
+     },
+     "whatsNew": {
+      "en-US": "to update from versions before 1.0.4, please uninstall and re-install, as the signing key has changed.\n\n* Fixed scrolling for long input text\n* Fixed QR code disappearing on orientation change\n* Removed unnecessary camera permission"
+     }
+    }
+   }
+  },
+  "soko.ekibun.xposed.applocale": {
+   "metadata": {
+    "added": 1666656000000,
+    "authorEmail": "soekibun@gmail.com",
+    "authorName": "ekibun",
+    "categories": [
+     "System",
+     "Xposed"
+    ],
+    "description": {
+     "en-US": "<p><i>Xposed App Locale</i> is an Xposed module that lets you set the language on a per-app basis.</p>\n"
+    },
+    "icon": {
+     "en-US": {
+      "name": "/soko.ekibun.xposed.applocale/en-US/icon.png",
+      "sha256": "7b918d8cb6009513175c54469b90181442947f19df16845ebee837055478bc0c",
+      "size": 11444
+     }
+    },
+    "lastUpdated": 1666656000000,
+    "license": "Apache-2.0",
+    "name": {
+     "en-US": "App Locale Mod"
+    },
+    "preferredSigner": "ca7c6af8f1cd48e9478b0f6c4835040ee5ff4e7c0910c4e7ffe1d7b88975443e",
+    "sourceCode": "https://github.com/ekibun/XposedAppLocale",
+    "summary": {
+     "en-US": "Xposed module to set language on a per-app basis"
+    }
+   },
+   "versions": {
+    "451bc313935f5ab0724aadbd1cdfa70cda9b59f2ba22f7833253aa8446750228": {
+     "added": 1666656000000,
+     "file": {
+      "name": "/soko.ekibun.xposed.applocale_16.apk",
+      "sha256": "451bc313935f5ab0724aadbd1cdfa70cda9b59f2ba22f7833253aa8446750228",
+      "size": 1984560
+     },
+     "manifest": {
+      "signer": {
+       "sha256": [
+        "ca7c6af8f1cd48e9478b0f6c4835040ee5ff4e7c0910c4e7ffe1d7b88975443e"
+       ]
+      },
+      "usesSdk": {
+       "minSdkVersion": 21,
+       "targetSdkVersion": 23
+      },
+      "versionCode": 16,
+      "versionName": "3.1.0"
+     }
+    }
+   }
+  }
+ },
+ "repo": {
+  "name": {
+   "en-US": "IzzyOnDroid F-Droid Repo"
+  },
+  "timestamp": 1796410164000
+ }
+}
