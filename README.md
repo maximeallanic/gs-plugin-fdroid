@@ -8,6 +8,11 @@ A GNOME Software plugin that lists, installs, updates and removes F-Droid apps, 
 have it yet. Without ATL the catalogue shows, but nothing installs. Not packaged by any distribution, not endorsed by
 GNOME or F-Droid.
 
+<p align="center">
+  <img src="docs/media/search-and-details.gif" width="800" alt="Recording of GNOME Software 51: 'fossify' is typed in the search field, the F-Droid apps of that name are listed, and a click on Fossify Calendar opens its page, with its icon, the F-Droid source and the Install button, then its screenshots.">
+  <br><sub>GNOME Software 51 in a throwaway nested GNOME Shell, with this plugin and the IzzyOnDroid index (real, public). Played 1.3 times faster. Search and the details page only: installing needs ATL and a desktop portal, which this capture session does not have. The list shows a generic icon for apps whose icon is not loaded yet.</sub>
+</p>
+
 ## Why
 
 F-Droid has thousands of free Android apps. With ATL they run on a Linux desktop, but installing one by hand means
